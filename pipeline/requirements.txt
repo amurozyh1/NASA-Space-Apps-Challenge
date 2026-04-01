@@ -1,0 +1,6 @@
+requests==2.32.3
+loguru==0.7.2
+numpy==1.26.4
+xarray==2023.11.0
+h5py>=3.10.0
+netCDF4==1.6.5
